@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.IO;
 
 namespace EF_Grupo001_FundAlg
 {
@@ -166,26 +167,23 @@ namespace EF_Grupo001_FundAlg
         }
 
         // Para el refresher xd eliminar todo
-
-        private void G1_RefrescarTodo()
-        {
-            // Cargar de archivo
-            G1_listaClientes = G1_Archivo.CargarClientes();
-            G1_listaProductos = G1_Archivo.CargarProductos();
-
-            // Volver a asignar a los DataGridView
-            dgvClientes.DataSource = null;
-            dgvClientes.DataSource = G1_listaClientes;
-
-            dgvProductos.DataSource = null;
-            dgvProductos.DataSource = G1_listaProductos;
-
-            // Limpiar total
-            lblTotal.Text = "Total: S/ 0.00";
-        }
         private void btnRefrescar_Click(object sender, EventArgs e)
         {
-            G1_RefrescarTodo();
+            G1_listaClientes.Clear();
+            G1_listaProductos.Clear();
+
+            File.WriteAllText("cliente.txt", "");
+            File.WriteAllText("producto.txt", "");
+
+            dgvClientes.DataSource = null;
+            dgvProductos.DataSource = null;
+
+            dgvClientes.DataSource = G1_listaClientes;
+            dgvProductos.DataSource = G1_listaProductos;
+
+            lblTotal.Text = "Total: S/. 0.00";
+
+            MessageBox.Show("Listas y archivos limpiados correctamente");
         }
     }
 }

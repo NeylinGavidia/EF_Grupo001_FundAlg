@@ -294,9 +294,9 @@
             this.groupBox3.Controls.Add(this.btnComprar);
             this.groupBox3.Controls.Add(this.lblTotal);
             this.groupBox3.Font = new System.Drawing.Font("Palatino Linotype", 8.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox3.Location = new System.Drawing.Point(893, 12);
+            this.groupBox3.Location = new System.Drawing.Point(893, 321);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(189, 452);
+            this.groupBox3.Size = new System.Drawing.Size(189, 325);
             this.groupBox3.TabIndex = 4;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "COMPRAS";
@@ -305,7 +305,7 @@
             // 
             this.lblTotal.AutoSize = true;
             this.lblTotal.Font = new System.Drawing.Font("Sylfaen", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotal.Location = new System.Drawing.Point(46, 373);
+            this.lblTotal.Location = new System.Drawing.Point(43, 214);
             this.lblTotal.Name = "lblTotal";
             this.lblTotal.Size = new System.Drawing.Size(52, 14);
             this.lblTotal.TabIndex = 16;
@@ -317,9 +317,9 @@
             this.btnComprar.BackColor = System.Drawing.Color.Khaki;
             this.btnComprar.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.btnComprar.Font = new System.Drawing.Font("Century", 9.75F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnComprar.Location = new System.Drawing.Point(18, 213);
+            this.btnComprar.Location = new System.Drawing.Point(19, 104);
             this.btnComprar.Name = "btnComprar";
-            this.btnComprar.Size = new System.Drawing.Size(151, 117);
+            this.btnComprar.Size = new System.Drawing.Size(151, 66);
             this.btnComprar.TabIndex = 15;
             this.btnComprar.Text = "Asignar y comprar";
             this.btnComprar.UseVisualStyleBackColor = false;
@@ -331,9 +331,9 @@
             this.btnRefrescar.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.btnRefrescar.Font = new System.Drawing.Font("Century", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRefrescar.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.btnRefrescar.Location = new System.Drawing.Point(911, 529);
+            this.btnRefrescar.Location = new System.Drawing.Point(912, 99);
             this.btnRefrescar.Name = "btnRefrescar";
-            this.btnRefrescar.Size = new System.Drawing.Size(151, 53);
+            this.btnRefrescar.Size = new System.Drawing.Size(151, 66);
             this.btnRefrescar.TabIndex = 18;
             this.btnRefrescar.Text = "Refrescar registros";
             this.btnRefrescar.UseVisualStyleBackColor = false;
