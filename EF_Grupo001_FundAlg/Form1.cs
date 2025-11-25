@@ -12,11 +12,15 @@ namespace EF_Grupo001_FundAlg
 {
     public partial class Form1 : Form
     {
+        //listas de productos y clientes
+
         List<G1_Cliente> G1_listaClientes = new List<G1_Cliente>();
         List<G1_Producto> G1_listaProductos = new List<G1_Producto>();
         public Form1()
         {
             InitializeComponent();
+
+            //aqui lee los archivos (txt) de la clase archivos 
             G1_listaClientes = G1_Archivo.CargarClientes();
             G1_listaProductos = G1_Archivo.CargarProductos();
 
@@ -64,34 +68,7 @@ namespace EF_Grupo001_FundAlg
 
         }
 
-        private void btnRegistrarProducto_Click(object sender, EventArgs e)
-        {
-            if (!G1_Validar.G1_SoloLetras(txtCategoria.Text))
-            {
-                MessageBox.Show("La categoría debe ser solo letras");
-                return;
-            }
-
-            if (!G1_Validar.G1_SoloNumeros(txtCodigo.Text))
-            {
-                MessageBox.Show("El código debe ser numérico");
-                return;
-            }
-
-            G1_listaProductos.Add(new G1_Producto
-            {
-                G1_codigo = txtCodigo.Text,
-                G1_nombre = txtNombreProducto.Text,
-                G1_categoria = txtCategoria.Text,
-                G1_precio = double.Parse(txtPrecio.Text)
-            });
-
-            dgvProductos.DataSource = null;
-            dgvProductos.DataSource = G1_listaProductos;
-
-            G1_Archivo.GuardarProductos(G1_listaProductos);
-        }
-
+        //este boton es para registrar a los clientes
         private void btnRegistrarCliente_Click(object sender, EventArgs e)
         {
             string nombres = txtNombres.Text.Trim();
@@ -134,7 +111,48 @@ namespace EF_Grupo001_FundAlg
             G1_Archivo.GuardarClientes(G1_listaClientes);
         }
 
-        private void btnComprar_Click(object sender, EventArgs e)
+        //este boton es para registrar los productos
+
+        private void btnRegistrarProducto_Click(object sender, EventArgs e)
+        {
+            if (!G1_Validar.G1_SoloLetras(txtCategoria.Text))
+            {
+                MessageBox.Show("La categoría debe ser solo letras");
+                return;
+            }
+
+            if (!G1_Validar.G1_SoloNumeros(txtCodigo.Text))
+            {
+                MessageBox.Show("El código debe ser numérico");
+                return;
+            }
+
+            G1_listaProductos.Add(new G1_Producto
+            {
+                G1_codigo = txtCodigo.Text,
+                G1_nombre = txtNombreProducto.Text,
+                G1_categoria = txtCategoria.Text,
+                G1_precio = double.Parse(txtPrecio.Text)
+            });
+
+            dgvProductos.DataSource = null;
+            dgvProductos.DataSource = G1_listaProductos;
+
+            G1_Archivo.GuardarProductos(G1_listaProductos);
+        }
+
+        private void dgvProductos_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void lblTotal_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        //este es el boton de asignar y comprar, se selecciona cliente, el producto y aparece el precio. Ademas de sumarse asuotmaticamente el cargo si se eligen mas productos
+        private void btnComprar_Click_1(object sender, EventArgs e)
         {
             int cliIndex = dgvClientes.CurrentRow.Index;
             int prodIndex = dgvProductos.CurrentRow.Index;
@@ -145,6 +163,29 @@ namespace EF_Grupo001_FundAlg
             cliente.G1_compras.Add(producto);
 
             lblTotal.Text = "Total: S/ " + cliente.G1_TotalGastado().ToString("0.00");
+        }
+
+        // Para el refresher xd eliminar todo
+
+        private void G1_RefrescarTodo()
+        {
+            // Cargar de archivo
+            G1_listaClientes = G1_Archivo.CargarClientes();
+            G1_listaProductos = G1_Archivo.CargarProductos();
+
+            // Volver a asignar a los DataGridView
+            dgvClientes.DataSource = null;
+            dgvClientes.DataSource = G1_listaClientes;
+
+            dgvProductos.DataSource = null;
+            dgvProductos.DataSource = G1_listaProductos;
+
+            // Limpiar total
+            lblTotal.Text = "Total: S/ 0.00";
+        }
+        private void btnRefrescar_Click(object sender, EventArgs e)
+        {
+            G1_RefrescarTodo();
         }
     }
 }

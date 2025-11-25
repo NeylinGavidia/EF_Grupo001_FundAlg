@@ -51,8 +51,9 @@
             this.label7 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.btnComprar = new System.Windows.Forms.Button();
             this.lblTotal = new System.Windows.Forms.Label();
+            this.btnComprar = new System.Windows.Forms.Button();
+            this.btnRefrescar = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvClientes)).BeginInit();
@@ -203,6 +204,7 @@
             this.dgvProductos.Name = "dgvProductos";
             this.dgvProductos.Size = new System.Drawing.Size(727, 132);
             this.dgvProductos.TabIndex = 19;
+            this.dgvProductos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvProductos_CellContentClick);
             // 
             // txtPrecio
             // 
@@ -289,46 +291,61 @@
             // 
             // groupBox3
             // 
-            this.groupBox3.Controls.Add(this.lblTotal);
             this.groupBox3.Controls.Add(this.btnComprar);
+            this.groupBox3.Controls.Add(this.lblTotal);
             this.groupBox3.Font = new System.Drawing.Font("Palatino Linotype", 8.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox3.Location = new System.Drawing.Point(12, 652);
+            this.groupBox3.Location = new System.Drawing.Point(893, 12);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(875, 85);
-            this.groupBox3.TabIndex = 3;
+            this.groupBox3.Size = new System.Drawing.Size(189, 452);
+            this.groupBox3.TabIndex = 4;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "COMPRAS";
+            // 
+            // lblTotal
+            // 
+            this.lblTotal.AutoSize = true;
+            this.lblTotal.Font = new System.Drawing.Font("Sylfaen", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotal.Location = new System.Drawing.Point(46, 373);
+            this.lblTotal.Name = "lblTotal";
+            this.lblTotal.Size = new System.Drawing.Size(52, 14);
+            this.lblTotal.TabIndex = 16;
+            this.lblTotal.Text = "TOTAL:";
+            this.lblTotal.Click += new System.EventHandler(this.lblTotal_Click);
             // 
             // btnComprar
             // 
             this.btnComprar.BackColor = System.Drawing.Color.Khaki;
             this.btnComprar.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.btnComprar.Font = new System.Drawing.Font("Century", 9.75F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnComprar.Location = new System.Drawing.Point(215, 30);
+            this.btnComprar.Location = new System.Drawing.Point(18, 213);
             this.btnComprar.Name = "btnComprar";
-            this.btnComprar.Size = new System.Drawing.Size(189, 37);
+            this.btnComprar.Size = new System.Drawing.Size(151, 117);
             this.btnComprar.TabIndex = 15;
             this.btnComprar.Text = "Asignar y comprar";
             this.btnComprar.UseVisualStyleBackColor = false;
-            this.btnComprar.Click += new System.EventHandler(this.btnComprar_Click);
+            this.btnComprar.Click += new System.EventHandler(this.btnComprar_Click_1);
             // 
-            // lblTotal
+            // btnRefrescar
             // 
-            this.lblTotal.AutoSize = true;
-            this.lblTotal.Font = new System.Drawing.Font("Sylfaen", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotal.Location = new System.Drawing.Point(469, 42);
-            this.lblTotal.Name = "lblTotal";
-            this.lblTotal.Size = new System.Drawing.Size(52, 14);
-            this.lblTotal.TabIndex = 16;
-            this.lblTotal.Text = "TOTAL:";
-            this.lblTotal.Click += new System.EventHandler(this.label9_Click);
+            this.btnRefrescar.BackColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.btnRefrescar.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.btnRefrescar.Font = new System.Drawing.Font("Century", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRefrescar.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnRefrescar.Location = new System.Drawing.Point(911, 529);
+            this.btnRefrescar.Name = "btnRefrescar";
+            this.btnRefrescar.Size = new System.Drawing.Size(151, 53);
+            this.btnRefrescar.TabIndex = 18;
+            this.btnRefrescar.Text = "Refrescar registros";
+            this.btnRefrescar.UseVisualStyleBackColor = false;
+            this.btnRefrescar.Click += new System.EventHandler(this.btnRefrescar_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.ClientSize = new System.Drawing.Size(901, 749);
+            this.ClientSize = new System.Drawing.Size(1094, 663);
+            this.Controls.Add(this.btnRefrescar);
             this.Controls.Add(this.groupBox3);
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
@@ -371,8 +388,9 @@
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.GroupBox groupBox3;
-        private System.Windows.Forms.Label lblTotal;
         private System.Windows.Forms.Button btnComprar;
+        private System.Windows.Forms.Label lblTotal;
+        private System.Windows.Forms.Button btnRefrescar;
     }
 }
 
