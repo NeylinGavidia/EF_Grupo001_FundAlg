@@ -128,12 +128,27 @@ namespace EF_Grupo001_FundAlg
                 return;
             }
 
+            double precio;
+
+            if (!double.TryParse(txtPrecio.Text, out precio))
+            {
+                MessageBox.Show("El precio debe ser un número válido.");
+                return;
+            }
+
+            if (precio < 0)
+            {
+                MessageBox.Show("El precio no puede ser negativo.");
+                return;
+            }
+
+            // Ahora sí se guarda
             G1_listaProductos.Add(new G1_Producto
             {
                 G1_codigo = txtCodigo.Text,
                 G1_nombre = txtNombreProducto.Text,
                 G1_categoria = txtCategoria.Text,
-                G1_precio = double.Parse(txtPrecio.Text)
+                G1_precio = precio
             });
 
             dgvProductos.DataSource = null;
