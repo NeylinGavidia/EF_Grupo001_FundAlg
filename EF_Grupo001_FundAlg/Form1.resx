@@ -118,10 +118,32 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pictureBox1.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        wAAADsABataJCQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAACwSURBVDhPtdLN
+        CgFRGIfxsbCRfMQ9yCWwxAVYILk2sZUrkI3cBQtugI2PPc+/jskcr2ZO8dSvpjPve2pqon/WwdTp6iCk
+        MR6eCTKVxwH+BUfoXWol3OBfcEcZqeWwgX/BFnqXqQZ2eC3v0URwLScoLQzQR8/Rs87a+FoFK7x/t2WN
+        Kj6awVqwzJGogBOsYcsZ2omr4QJr2HJFHXFF6NAatuhH006iIRZYptDMCL8oip5A6F48sbJpEQAAAABJ
+        RU5ErkJggg==
+</value>
+  </data>
+  <metadata name="Nombre.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="Apellidos.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="DNI.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="Celular.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
   <data name="pictureBox3.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
-        EAAACxABrSO9dQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAADuSURBVDhPxdOx
+        DwAACw8BkvkDpQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAADuSURBVDhPxdOx
         agJBFIXhVRsJNhYWNhYatLKR2CSNVUCfQUgRCVa2qYJoGfQFLNNJeltBhICVjUUghZ2vICKa/yy7YTIO
         rp0HPnZmdu5lYGe9M7nBDD8oaeHSxHGLV0wxwhhFJBGZMvY4Bs9dMD6gicjcQQUuL4hMBa5ieUZkrt+g
         ClextKHco4OEP3PkCS2LinOoQc3WcDao4w099A3hF1hBDR79mRVdHvPIpiEawVg39CR2cRc6biiLb+jd
@@ -129,20 +151,22 @@
         AElFTkSuQmCC
 </value>
   </data>
-  <data name="pictureBox1.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wQAADsEBuJFr7QAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAACwSURBVDhPtdLN
-        CgFRGIfxsbCRfMQ9yCWwxAVYILk2sZUrkI3cBQtugI2PPc+/jskcr2ZO8dSvpjPve2pqon/WwdTp6iCk
-        MR6eCTKVxwH+BUfoXWol3OBfcEcZqeWwgX/BFnqXqQZ2eC3v0URwLScoLQzQR8/Rs87a+FoFK7x/t2WN
-        Kj6awVqwzJGogBOsYcsZ2omr4QJr2HJFHXFF6NAatuhH006iIRZYptDMCL8oip5A6F48sbJpEQAAAABJ
-        RU5ErkJggg==
-</value>
-  </data>
+  <metadata name="Codigo.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="Producto.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="Categoría.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="Precio.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
   <data name="pictureBox2.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wQAADsEBuJFr7QAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAFuSURBVDhPjdPN
+        wAAADsABataJCQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAFuSURBVDhPjdPN
         K2VxHMfxG4rxtFBqdiT+AQsLg9loSlJWHlbKgixkZuEf0LBBWYyVBc1KEcpWosjzs1kMM8hMCjuyYuH9
         PveU6z7Ip16d8zv3nPv7/s7veyLvTDt2cYO/GEEOgmQhLXqaNOPYQxVyUYRRnIXjyCYO0eAgLvX4h/Rg
         9JIMTGDYQTG+YsVBXCbRi9gKZzGEPFhFkDKcohqlyIaZQx1aMANnXYcPW8U1gnzAf2xjC3+whlt8h1mA
@@ -155,7 +179,7 @@
   <data name="pictureBox4.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wQAADsEBuJFr7QAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAIeSURBVDhPY8AH
+        wAAADsABataJCQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAIeSURBVDhPY8AH
         cm+psIMwlEsciF2lJJe4Qa0tfoPq2bi1yq9AOBHIjl2j0u0zU5ILqgw7iFupEpO0SfV9xj6N/xn7ETjv
         pNb/uNUqN3O34XFN7EqVqNQd6v9Td6r/T9qs+j9ujcohoO2dIJy8Te1QyEJ5y+Z7jm7tT5221N5ysK//
         X88E1QqyWVU6fp3KV5DmhA2qH+M2KPtBpVBA7XW7qkk/Pf63P3P6X3vNbtLM/8asYIm41crtIGcnbVH7
@@ -168,6 +192,18 @@
         zwAAAABJRU5ErkJggg==
 </value>
   </data>
+  <metadata name="Nombre.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="Apellidos.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="DNI.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="Celular.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
   <data name="$this.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         /9j/4AAQSkZJRgABAQEAAAAAAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZ
