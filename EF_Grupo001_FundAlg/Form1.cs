@@ -116,6 +116,8 @@ namespace EF_Grupo001_FundAlg
 
         private void btnRegistrarProducto_Click(object sender, EventArgs e)
         {
+            //excepciones
+            
             if (!G1_Validar.G1_SoloLetras(txtCategoria.Text))
             {
                 MessageBox.Show("La categoría debe ser solo letras");
@@ -127,6 +129,8 @@ namespace EF_Grupo001_FundAlg
                 MessageBox.Show("El código debe ser numérico");
                 return;
             }
+
+            //excepcion para no negativos xd
 
             double precio;
 
@@ -142,7 +146,8 @@ namespace EF_Grupo001_FundAlg
                 return;
             }
 
-            // Ahora sí se guarda
+            //guardado del producto
+
             G1_listaProductos.Add(new G1_Producto
             {
                 G1_codigo = txtCodigo.Text,
